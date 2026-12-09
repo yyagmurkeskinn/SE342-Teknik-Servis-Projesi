@@ -1,0 +1,9 @@
+﻿talep_id  teknisyen  cihaz_bilgisi    ariza_aciklamasi      durum                  
+--------  ---------  ---------------  --------------------  -----------------------
+1         Ali ├çelik  Samsung Telefon  Ekran a├ğ─▒lm─▒yor       Teklif Onay─▒ Bekleniyor
+2         Ali ├çelik  Lenovo Laptop    Bilgisayar a├ğ─▒lm─▒yor  Onar─▒m Devam Ediyor    
+6         Ali ├çelik  Asus Laptop      Cihaz ├ğok ─▒s─▒n─▒yor    Atand─▒                 
+teklif_id  talep_id  musteri       cihaz_bilgisi    tutar  durum                    
+---------  --------  ------------  ---------------  -----  -------------------------
+1          1         Ahmet Y─▒lmaz  Samsung Telefon  2500   M├╝┼şteri Karar─▒ Bekleniyor
+5          5         Ay┼şe Demir    Samsung Tablet   900    M├╝┼şteri Karar─▒ Bekleniyor
